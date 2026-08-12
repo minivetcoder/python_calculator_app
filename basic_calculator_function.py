@@ -12,7 +12,7 @@ def basic_calculator(a,b,operation):
     elif operation == "multiply":
       result = a * b
     else:
-      result = "Operations supported: add, subtract, divide, multiple only"
+  result = "Operations supported: add, subtract, divide, multiple only"
     
   else:
     result = "Please enter a valid number for a & b"
